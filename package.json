@@ -1,0 +1,16 @@
+{
+  "name": "ibrahim-ghost-system",
+  "version": "2.0.0",
+  "description": "Ghost Control System with AI",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.61.1",
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2",
+    "archiver": "^6.0.1",
+    "multer": "^1.4.5-lts.1"
+  }
+}
